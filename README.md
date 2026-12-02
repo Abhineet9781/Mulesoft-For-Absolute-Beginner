@@ -223,6 +223,27 @@ Learn how to configure a MySQL JDBC connection in Anypoint Studio, use the Datab
 9. [**19.8 — Transactions, Testing, Troubleshooting, and Flow Snapshots**](Chapter%2019%3A%20Database%20Integration%20MySQL%20and%20CRUD%20POC/19.8-Transactions-Testing-Troubleshooting-and-Flow-Snapshots.md) — transaction diagrams, test matrix, troubleshooting, and real Studio screenshot checklist.
 10. [**19.9 — Practice Set, Interview Questions, and Capstone**](Chapter%2019%3A%20Database%20Integration%20MySQL%20and%20CRUD%20POC/19.9-Practice-Questions-and-Capstone.md) — implementation challenges, Employee Management API capstone, and 100-point scoring rubric.
 
+
+
+### Chapter 21: ActiveMQ, Queues, Topics, and Mule JMS
+
+A practical ActiveMQ Classic and Mule 4 JMS learning path: install and operate a local broker, publish to queues and topics, consume messages with Mule, implement request/reply, understand durable subscriptions, acknowledgement modes, redelivery, DLQs, and persistent delivery.
+
+1. [**21.0 — ActiveMQ, Queues, Topics, and Mule JMS Learning Path**](Chapter%2021/21.0-README-ActiveMQ-Queues-Topics-and-Mule-JMS-Learning-Path.md) — roadmap, lab architecture, prerequisites, and official references.
+2. [**21.1 — Messaging, Brokers, JMS, and ActiveMQ Fundamentals**](Chapter%2021/21.1-Messaging-Brokers-JMS-and-ActiveMQ-Fundamentals.md) — terminology, broker role, JMS, ActiveMQ Classic, and Artemis distinction.
+3. [**21.2 — Download, Install, Start, and Stop ActiveMQ Classic**](Chapter%2021/21.2-Download-Install-Start-Stop-ActiveMQ-Classic.md) — download, Java check, Windows/Linux/macOS commands, web console, and test queue.
+4. [**21.3 — Queues vs Topics: Point-to-Point and Publish-Subscribe**](Chapter%2021/21.3-Queues-vs-Topics-Point-to-Point-and-Publish-Subscribe.md) — delivery patterns, competing consumers, fan-out, and durable subscriptions.
+5. [**21.4 — Configure Mule JMS Connector for ActiveMQ**](Chapter%2021/21.4-Configure-Mule-JMS-Connector-for-ActiveMQ.md) — JMS global configuration, broker URL, credentials, and connectivity checks.
+6. [**21.5 — Publish to an ActiveMQ Queue Using an HTTP API**](Chapter%2021/21.5-Publish-to-ActiveMQ-Queue-Using-HTTP-API.md) — HTTP Listener, request validation, JMS Publish, and HTTP 202 response.
+7. [**21.6 — Subscribe to a Queue with On New Message**](Chapter%2021/21.6-Subscribe-to-Queue-with-On-New-Message.md) — listener source, transformation, processing, and failure experiment.
+8. [**21.7 — Consume and Publish-Consume JMS Operations**](Chapter%2021/21.7-Consume-and-Publish-Consume-JMS-Operations.md) — on-demand Consume, request/reply, correlation IDs, and timeouts.
+9. [**21.8 — Topic Publish/Subscribe Flows and Durable Subscriptions**](Chapter%2021/21.8-Topic-Publish-Subscribe-Flows-and-Durable-Subscriptions.md) — topic publisher, multiple subscribers, durable behavior, and selectors.
+10. [**21.9 — JMS Acknowledgement Modes, Redelivery, and DLQ**](Chapter%2021/21.9-JMS-Acknowledgement-Modes-Redelivery-and-DLQ.md) — AUTO, DUPS_OK, IMMEDIATE, MANUAL, idempotency, and poison messages.
+11. [**21.10 — Persistent vs Non-Persistent JMS Messages**](Chapter%2021/21.10-Persistent-vs-Non-Persistent-JMS-Messages.md) — storage intent, delivery-mode configuration, and restart experiment.
+12. [**21.11 — ActiveMQ + Mule Capstone, Practice, and Troubleshooting**](Chapter%2021/21.11-ActiveMQ-Mule-Hands-On-Capstone-Practice-and-Troubleshooting.md) — end-to-end publisher/worker/subscriber project, test matrix, practice, and scoring rubric.
+
+**Lab note:** this chapter focuses on ActiveMQ Classic 5.x; Artemis is a separate broker. Diagrams are reference diagrams, not actual Studio screenshots. Capture your own screenshots and validate version-specific connector configuration in Studio.
+
 ## 🖼️ Diagram Assets
 
 - [**API-Led Connectivity diagram (SVG)**](assets/api-led-connectivity.svg)
